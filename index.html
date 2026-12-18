@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Love Story - Nazar & Indah</title>
+    <!-- Google Fonts untuk nuansa romantis -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Playfair+Display:ital,wght@0,500;0,700;1,400&family=Poppins:wght@300;400;500;600&display=swap"
+        rel="stylesheet">
+    <!-- Font Awesome untuk Ikon -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Navigasi -->
+    <header class="navbar">
+        <div class="nav-container">
+            <a href="#home" class="logo">N & I <i class="fa-solid fa-heart"></i></a>
+            <button class="menu-toggle" id="mobile-menu" aria-label="Toggle Menu">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+            <nav class="nav-links" id="nav-links">
+                <a href="#home">Home</a>
+                <a href="#story">Our Story</a>
+                <a href="#memories">Memories</a>
+                <a href="#timeline">Timeline</a>
+                <a href="#letter">Love Letter</a>
+                <a href="#moments">Our Moments</a>
+                <a href="#counter">Counter</a>
+                <a href="#bucket">Bucket List</a>
+                <a href="#contact">Contact</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- 1. Home -->
+    <section id="home" class="hero">
+        <div class="hero-overlay"></div>
+        <div class="hero-content fade-in">
+            <p class="hero-subtitle">Selamat Datang di Kisah Kecil Kita</p>
+            <h1 class="hero-title">Nazar & Indah</h1>
+            <p class="hero-quote">"Dari sekian banyak kebetulan di dunia, bertemu denganmu adalah yang paling aku
+                syukuri."</p>
+            <div class="hero-photo-frame">
+                <img src="https://images.unsplash.com/photo-1518199266791-5375a83190b7?auto=format&fit=crop&w=800&q=80"
+                    alt="Foto Pasangan">
+            </div>
+            <a href="#story" class="btn-romantic">Mulai Jelajahi <i class="fa-solid fa-arrow-down"></i></a>
+        </div>
+    </section>
+
+    <!-- 2. Our Story -->
+    <section id="story" class="section bg-light">
+        <div class="container">
+            <div class="section-header">
+                <span class="script-accent">Awal Segalanya</span>
+                <h2>Our Story</h2>
+                <div class="divider"><i class="fa-solid fa-heart"></i></div>
+            </div>
+            <div class="story-grid">
+                <div class="story-image">
+                    <img src="https://images.unsplash.com/photo-1522673607200-164d1b6ce486?auto=format&fit=crop&w=700&q=80"
+                        alt="Cerita Kita">
+                </div>
+                <div class="story-text">
+                    <h3>Bagaimana Kita Bertemu</h3>
+                    <p>Semuanya berawal dari sebuah sore yang hujan di sebuah kedai kopi kecil. Tak ada rencana khusus,
+                        hanya dua orang asing yang kebetulan berbagi meja yang sama dan memulai obrolan ringan tentang
+                        buku dan musik favorit.</p>
+                    <p>Dari obrolan singkat itu, hari-hari terasa lebih cepat berlalu saat dihabiskan bersama. Tawa yang
+                        dulu jarang terdengar kini menjadi melodi harian yang selalu dirindukan. Hingga akhirnya, kita
+                        memutuskan untuk berjalan beriringan dan menulis cerita ini bersama.</p>
+                    <div class="story-signature">~ Sejak 14 Februari 2024</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. Memories (Galeri Foto & Video) -->
+    <section id="memories" class="section bg-white">
+        <div class="container">
+            <div class="section-header">
+                <span class="script-accent">Kumpulan Kenangan</span>
+                <h2>Memories</h2>
+                <div class="divider"><i class="fa-solid fa-camera-retro"></i></div>
+            </div>
+            <div class="filter-buttons">
+                <button class="filter-btn active" data-filter="all">Semua</button>
+                <button class="filter-btn" data-filter="photo">Foto</button>
+                <button class="filter-btn" data-filter="video">Video</button>
+            </div>
+            <div class="gallery-grid">
+                <div class="gallery-item" data-category="photo">
+                    <img src="https://images.unsplash.com/photo-1516589178581-6cd7833ae3b2?auto=format&fit=crop&w=600&q=80"
+                        alt="Sunset Date">
+                    <div class="gallery-caption">Sunset Date Pertama</div>
+                </div>
+                <div class="gallery-item" data-category="photo">
+                    <img src="https://images.unsplash.com/photo-1494774157365-9e04c6720e47?auto=format&fit=crop&w=600&q=80"
+                        alt="Jalan Sore">
+                    <div class="gallery-caption">Jalan Sore di Taman</div>
+                </div>
+                <div class="gallery-item" data-category="video">
+                    <div class="video-wrapper">
+                        <img src="https://images.unsplash.com/photo-1529333166437-7750a6dd5a70?auto=format&fit=crop&w=600&q=80"
+                            alt="Video Kenangan">
+                        <div class="play-overlay"><i class="fa-solid fa-circle-play"></i></div>
+                    </div>
+                    <div class="gallery-caption">Vlog Liburan Kita (Video)</div>
+                </div>
+                <div class="gallery-item" data-category="photo">
+                    <img src="https://images.unsplash.com/photo-1501901609772-df0848060b33?auto=format&fit=crop&w=600&q=80"
+                        alt="Kopi Bareng">
+                    <div class="gallery-caption">Coffee & Talk</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. Timeline -->
+    <section id="timeline" class="section bg-light">
+        <div class="container">
+            <div class="section-header">
+                <span class="script-accent">Jejak Langkah</span>
+                <h2>Timeline</h2>
+                <div class="divider"><i class="fa-solid fa-route"></i></div>
+            </div>
+            <div class="timeline-wrapper">
+                <div class="timeline-item left">
+                    <div class="timeline-content">
+                        <span class="timeline-date">12 November 2023</span>
+                        <h3>Pertemuan Pertama</h3>
+                        <p>Berbagi meja di kedai kopi sudut kota dan bertukar nomor telepon untuk pertama kalinya.</p>
+                    </div>
+                </div>
+                <div class="timeline-item right">
+                    <div class="timeline-content">
+                        <span class="timeline-date">20 Desember 2023</span>
+                        <h3>Kencan Pertama</h3>
+                        <p>Menonton film bersama dan makan malam sambil tertawa hingga lupa waktu.</p>
+                    </div>
+                </div>
+                <div class="timeline-item left">
+                    <div class="timeline-content">
+                        <span class="timeline-date">14 Februari 2024</span>
+                        <h3>Resmi Bersama</h3>
+                        <p>Hari di mana kita berjanji untuk saling menjaga dan memulai babak baru sebagai pasangan.</p>
+                    </div>
+                </div>
+                <div class="timeline-item right">
+                    <div class="timeline-content">
+                        <span class="timeline-date">14 Februari 2025</span>
+                        <h3>Anniversary Pertama</h3>
+                        <p>Merayakan satu tahun penuh cinta, doa, dan kenangan indah di pinggir pantai.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. Love Letter -->
+    <section id="letter" class="section bg-white">
+        <div class="container">
+            <div class="section-header">
+                <span class="script-accent">Dari Hati ke Hati</span>
+                <h2>Love Letter</h2>
+                <div class="divider"><i class="fa-solid fa-envelope-open-heart"></i></div>
+            </div>
+            <div class="letter-wrapper">
+                <button class="btn-romantic" id="toggle-letter-btn">
+                    <i class="fa-solid fa-envelope"></i> Buka Surat Cinta
+                </button>
+                <div class="letter-paper hidden" id="letter-content">
+                    <p class="letter-salutation">Untukmu yang tersayang,</p>
+                    <p>Terima kasih telah hadir dan mewarnai hari-hariku dengan begitu banyak kesabaran dan kasih
+                        sayang. Bersamamu, hal-hal sederhana terasa begitu istimewa—mulai dari obrolan larut malam,
+                        secangkir kopi di pagi hari, hingga diam yang tetap terasa hangat.</p>
+                    <p>Aku tahu perjalanan kita tidak akan selalu mulus, tapi aku berjanji akan selalu menjadi rumah
+                        tempatmu pulang, tangan yang menggenggammu saat lelah, dan orang pertama yang bertepuk tangan
+                        paling keras untuk setiap pencapaianmu.</p>
+                    <p>Mari kita tumbuh menua bersama dengan hati yang tetap sama hangatnya seperti hari pertama.</p>
+                    <p class="letter-closing">Dengan seluruh cintaku,<br><span>Raka</span></p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 6. Our Moments -->
+    <section id="moments" class="section bg-light">
+        <div class="container">
+            <div class="section-header">
+                <span class="script-accent">Tanggal Istimewa</span>
+                <h2>Our Moments</h2>
+                <div class="divider"><i class="fa-solid fa-calendar-heart"></i></div>
+            </div>
+            <div class="moments-grid">
+                <div class="moment-card">
+                    <i class="fa-solid fa-ring moment-icon"></i>
+                    <h3>Tanggal Jadian</h3>
+                    <p class="moment-date">14 Februari 2024</p>
+                    <p class="moment-desc">Hari terbaik yang mengawali perjalanan cinta kita berdua.</p>
+                </div>
+                <div class="moment-card">
+                    <i class="fa-solid fa-cake-candles moment-icon"></i>
+                    <h3>Ulang Tahun Nisa</h3>
+                    <p class="moment-date">18 Mei</p>
+                    <p class="moment-desc">Hari lahir seseorang yang membuat duniaku jauh lebih indah.</p>
+                </div>
+                <div class="moment-card">
+                    <i class="fa-solid fa-plane-departure moment-icon"></i>
+                    <h3>Liburan Pertama</h3>
+                    <p class="moment-date">10 Agustus 2024</p>
+                    <p class="moment-desc">Menyaksikan matahari terbit bersama di atas bukit.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 7. Love Counter -->
+    <section id="counter" class="section counter-section">
+        <div class="container">
+            <div class="section-header light">
+                <span class="script-accent">Menghitung Waktu Bersama</span>
+                <h2>Love Counter</h2>
+                <p>Kita telah berjalan bersama sejak 14 Februari 2024</p>
+            </div>
+            <div class="counter-grid">
+                <div class="counter-box">
+                    <span id="days">0</span>
+                    <p>Hari</p>
+                </div>
+                <div class="counter-box">
+                    <span id="hours">0</span>
+                    <p>Jam</p>
+                </div>
+                <div class="counter-box">
+                    <span id="minutes">0</span>
+                    <p>Menit</p>
+                </div>
+                <div class="counter-box">
+                    <span id="seconds">0</span>
+                    <p>Detik</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 8. Bucket List -->
+    <section id="bucket" class="section bg-white">
+        <div class="container">
+            <div class="section-header">
+                <span class="script-accent">Mimpi Kita Bersama</span>
+                <h2>Bucket List</h2>
+                <div class="divider"><i class="fa-solid fa-list-check"></i></div>
+            </div>
+            <div class="bucket-wrapper">
+                <form id="bucket-form" class="bucket-form">
+                    <input type="text" id="bucket-input" placeholder="Tulis impian baru kita di sini..." required>
+                    <button type="submit" class="btn-romantic">Tambah</button>
+                </form>
+                <ul id="bucket-list" class="bucket-list">
+                    <li class="completed">
+                        <label><input type="checkbox" checked> <span>Menonton konser musik favorit berdua</span></label>
+                    </li>
+                    <li>
+                        <label><input type="checkbox"> <span>Liburan road trip ke Bali</span></label>
+                    </li>
+                    <li>
+                        <label><input type="checkbox"> <span>Memasak makan malam romantis di rumah</span></label>
+                    </li>
+                    <li>
+                        <label><input type="checkbox"> <span>Melihat bintang di perbukitan sambil
+                                berkemah</span></label>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- 9. Contact (Pesan & Ungkapan Perasaan) -->
+    <section id="contact" class="section bg-light">
+        <div class="container">
+            <div class="section-header">
+                <span class="script-accent">Tinggalkan Pesan</span>
+                <h2>Contact & Love Notes</h2>
+                <div class="divider"><i class="fa-solid fa-paper-plane"></i></div>
+            </div>
+            <div class="contact-wrapper">
+                <form id="contact-form" class="contact-form">
+                    <div class="form-group">
+                        <label for="sender-name">Dari</label>
+                        <input type="text" id="sender-name" placeholder="Nama kamu..." required>
+                    </div>
+                    <div class="form-group">
+                        <label for="sender-mood">Suasana Hati</label>
+                        <select id="sender-mood">
+                            <option value="Rindu banget 🥺">Rindu banget 🥺</option>
+                            <option value="Bahagia selalu 🥰">Bahagia selalu 🥰</option>
+                            <option value="Ingin dipeluk 🤗">Ingin dipeluk 🤗</option>
+                            <option value="Terima kasih untuk hari ini ✨">Terima kasih untuk hari ini ✨</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="sender-message">Pesan / Ungkapan Perasaan</label>
+                        <textarea id="sender-message" rows="4" placeholder="Tuliskan apa yang sedang kamu rasakan..."
+                            required></textarea>
+                    </div>
+                    <button type="submit" class="btn-romantic full-width">Kirim Pesan Cinta <i
+                            class="fa-solid fa-heart"></i></button>
+                </form>
+                <div id="messages-board" class="messages-board">
+                    <h3>Catatan Tersimpan</h3>
+                    <div class="note-card">
+                        <div class="note-header">
+                            <strong>Nisa</strong>
+                            <span>Bahagia selalu 🥰</span>
+                        </div>
+                        <p>"Jangan lupa makan siang dan jaga kesehatan ya hari ini!"</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <p>Dibuat dengan penuh cinta untuk <strong>Raka & Nisa</strong> &copy; 2026</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
